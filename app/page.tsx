@@ -54,8 +54,8 @@ export default function Home() {
         <div className="container hero-content">
           <div className="hero-left">
             <div className="hero-eyebrow"><span className="availability-dot"/> DESIGN BACKGROUND × ENGINEERING MINDSET <span className="tiny-star">✳</span> UTRECHT, NL</div>
-            <h1>Design with intent.<br/><em>Built with precision.</em><br/>Made to matter<span className="accent-period">.</span></h1>
-            <p className="hero-summary">Ik ben <strong>Roger Chin A Foeng</strong>. Met een achtergrond in grafisch design en een focus op IT en development combineer ik visuele kwaliteit met doordachte techniek. Van het grote idee tot het kleinste detail.</p>
+            <h1>Designed with vision.<br/><em>Engineered with precision<span className="accent-period">.</span></em></h1>
+            <p className="hero-summary">Independent developer, designer and system engineer. Creating innovative applications, building digital platforms, and developing and managing websites for multiple businesses.<br/><br/>Combining creativity, technology and reliability to deliver digital experiences built to last.</p>
             <div className="hero-buttons">
               <a className="button button-primary" href="#work">Ontdek mijn projecten <ArrowUpRight size={17}/></a>
               <a className="button button-quiet" href="#lab">Open The Bureau <ArrowUpRight size={16}/></a>
